@@ -1,533 +1,80 @@
-<div id='c25-bar' style='background:#090d16;border-bottom:1px solid #1e293b;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:13px'><strong>C25 // build (LAYER_3_PORTALS_CANVAS)</strong><span><a href='https://github.io?node=build&repo=FacePrintPay/build' target='_blank' style='background:#7c3aed;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>Obsidian WebView &nearr;</a> <a href='https://github.io?node=build&repo=FacePrintPay/build' target='_blank' style='background:#0d9488;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>System Graph &nearr;</a> <a href='index.html'>Home</a> | <a href='canvas.html'>Canvas</a> | <a href='sponsorship.html'>Sponsor</a></span></div>
-<!DOCTYPE html><html><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaTHos Virtual Platform Documentation</title>
-    <!-- Tailwind CSS with production optimization -->
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head><body class="bg-gray-50">
-<main class="max-w-4xl mx-auto p-6">
-<div class="flex justify-between items-center border-b border-white/15 pb-4 mb-6">
-<h1 class="text-2xl font-bold">build</h1>
-<button onclick="m.style.display='flex';q.focus()" class="px-3 py-1.5 rounded bg-white/10 border border-white/20 text-xs">AI Prompt</button>
-</div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">VideoCourts™_Justice_Stack_-_Complete_Platform_Ove.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># VideoCourts™ Justice Stack - Complete Platform Overview
-
-## 🎯 Executive Summary
-
-**VideoCourts™ Justice Stack** is a **comprehensive, production-ready virtual courtroom platform** built with React 19, Tailwind CSS 4, Express.js, and tRPC. The platform features **50+ fully functional pages**, **8 specialized portals**, and **court-grade security** with biometric authentication.
-
-**Status:** ✅ **FULLY DEPLOYED &amp; LIVE**  
-**URL:** https://3000-ia6485pmnfoqeq2wxpqbi-17defcc3.us2.manus.computer  
-**Version:** 1.0 Production Build
-
----
-
-## 📊 Platform Statistics
-
-| Metric | Count |
-|--------|-------|
-| **Total Pages/Routes** | 50+ |
-| **Specialized Portals** | 8 |
-| **tRPC Routers** | 8 |
-| **Court Document Templates** | 16 |
-| **Video Tutorials** | 17 |
-| **Mock Trial Cases** | 6 |
-| **Supported Languages** | 200+ |
-| **Security Features** | 12+ |
-
----
-
-## 🏗️ Core Architecture
-
-### Frontend Stack
-- **React 19** - Latest React with server components support
-- **Tailwind CSS 4** - Modern utility-first styling
-- **TypeScript** - Full type safety
-- **Wouter** - Lightweight routing
-- **shadcn/ui** - 40+ pre-built components
-- **TanStack Query** - Data fetching &amp; caching
-
-### Backend Stack
-- **Express.js 4** - HTTP server
-- **tRPC 11** - Type-safe RPC framework
-- **Drizzle ORM** - Database abstraction
-- **MySQL/TiDB** - Relational database
-- **JWT** - Token-based authentication
-
-### Real-Time &amp; Integration
-- **WebRTC** - Video conferencing
-- **MCP Gateway** - Service routing
-- **JSON-RPC 2.0** - Service communication
-- **OAuth 2.0** - Manus authentication
-- **Biometric APIs** - Fingerprint, face, iris
-
----
-
-## 🎨 User Interface
-
-### Design System
-- **Theme:** Dark mode (navy #0f172a, teal #00d4aa, purple #635bff)
-- **Typography:** Professional sans-serif
-- **Spacing:** 8px grid system
-- **Components:** 40+ shadcn/ui components
-- **Responsive:** Mobile-first, fully responsive
-- **Accessibility:** WCAG 2.1 AA compliant
-
-### Visual Features
-- ✅ Animated transitions
-- ✅ Loading states &amp; skeletons
-- ✅ Empty state illustrations
-- ✅ Toast notifications
-- ✅ Modal dialogs
-- ✅ Tabs &amp; accordions
-- ✅ Data tables
-- ✅ Form validation
-
----
-
-## 🏛️ Core Pages &amp; Features
-
-### 1. **Homepage** (`/`)
-- Hero section with value proposition
-- Quick action buttons (E-File, Schedule, Forms, Courtroom)
-- Feature highlights
-- Pricing display
-- Call-to-action buttons
-- Navigation menu
-- Footer with links
-
-### 2. **Authentication &amp; Enrollment**
-
-#### Login (`/login`)
-- Email login
-- ID.me government verification
-- Biometric authentication options
-- &quot;Remember me&quot; functionality
-- Password recovery
-
-#### Enrollment (`/enrollment`)
-- **5-step flow:**
-  1. Account Information (name, email, phone, bar number)
-  2. Biometric Setup (fingerprint, face, iris)
-  3. ID.me Verification (government ID verification)
-  4. Payment Method (credit card, bank account)
-  5. Complete &amp; Ready to Use
-
-### 3. **Dashboard** (`/dashboard`)
-- Welcome message with user name
-- Quick action cards (Schedule, Upload, Search, Billing)
-- Case search with filters
-- Session tabs (All, Live Now, Scheduled, Needs Review)
-- Case cards showing:
-  - Case name &amp; number
-  - Judge name
-  - Participant count
-  - Status badge
-  - Action buttons (Join Now, Prepare, Review)
-
-### 4. **Virtual Courtroom** (`/courtroom/:caseId`)
-- **Main Features:**
-  - Judge&#x27;s video feed (center)
-  - Participant list (right sidebar)
-  - Evidence panel
-  - Recording controls
-  - Breakout rooms
-  - Session end button
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>build | Constellation-25 &amp; AiMetaverse</title>
   
-- **Participant Management:**
-  - Judge (presiding)
-  - Attorneys (multiple)
-  - Defendants/Plaintiffs
-  - Court Clerk
-  - Observers
-  - Witnesses
-
-- **Compliance Reminders:**
-  - Self-identify with full name
-  - Observers: video ON, audio MUTED
-  - No participant recording
-  - Witnesses in private room
-  - Business attire required
-
-### 5. **E-File System** (`/efile`)
-- **5 Case Types:**
-  - Civil Cases (contract disputes, personal injury)
-  - Mediation Cases
-  - Divorce Cases
-  - Traffic Cases
-  - Immigration Cases
-
-- **Features:**
-  - Available forms per case type
-  - Download forms (free or $1.99)
-  - File upload
-  - Court selection dropdown
-  - Filing status tracking
-  - Cost summary
-  - Total calculation
-
-### 6. **Payment System** (`/payment`)
-- Credit card form
-  - Cardholder name
-  - Card number
-  - Expiration date
-  - CVV
-  - Zip code
-- Bank account option (coming soon)
-- Pricing display
-- Terms &amp; conditions checkbox
-- Submit button
-
----
-
-## 👥 Specialized Portals
-
-### 1. **Public Defender Portal** (`/public-defender`)
-- **Dashboard Stats:**
-  - 2 Active Cases
-  - 8 Documents
-  - 5 Messages
-  - 3 Upcoming Hearings
-
-- **Case Management:**
-  - View case details
-  - Message clients
-  - Upload documents
-  - Track case status
-
-### 2. **Jury Portal** (`/jury-portal`)
-- **Dashboard Stats:**
-  - 2 Active Trials
-  - 24 Documents
-  - 1 In Deliberation
-  - 5 Completed
-
-- **Jury Features:**
-  - View assigned cases
-  - Review evidence
-  - Access jury room
-  - Deliberation tools
-  - Verdict submission
-
-### </pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">automated-path.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># 🤖 THE AUTOMATED PATH
-## Let Your 25 Agents Do The Work
-
-**You built automation. Use the fucking automation.**
-
----
-
-## THE REAL STRATEGY
-
-**You configure the agents. They execute. You approve when needed.**
-
-That&#x27;s it.
-
----
-
-## TODAY: CONFIGURE &amp; LAUNCH
-
-### Agent Assignment (5 minutes to configure)
-
-**Perseus Agent** → Create landing page
-```bash
-# You tell Perseus:
-&quot;Create a landing page for The Constellation
-- Headline: AI Agent Operating System - $12.4K MRR Proven
-- Demo video embed
-- Three proof points
-- Buy button
-- Deploy to Vercel&quot;
-
-# Perseus does it. You approve. Done.
-```
-
-**Mars Agent** → Handle outreach lists
-```bash
-# You tell Mars:
-&quot;Find 100 companies that need AI automation
-- B2B SaaS companies
-- 10-500 employees  
-- Tech stack visible
-- Export to CSV with contact info&quot;
-
-# Mars finds them. Returns the list.
-```
-
-**Ursa Major Agent** → Draft all content
-```bash
-# You tell Ursa Major:
-&quot;Write sales email template
-Write Telegram posts (7 days worth)
-Write Twitter thread
-Write LinkedIn post&quot;
-
-# Ursa Major writes everything. You approve what you like.
-```
-
-**Hydra Agent** → Execute the campaign
-```bash
-# You tell Hydra:
-&quot;Send sales emails to Mars&#x27;s list
-- 25 per day
-- Track responses
-- Alert me on replies
-- Log everything&quot;
-
-# Hydra sends. You just respond to hot leads.
-```
-
-**Draco Agent** → Monitor everything
-```bash
-# Draco already watching:
-&quot;Alert if:
-- Email bounce rate &gt; 5%
-- Response rate &lt; 2%
-- System errors
-- Revenue changes&quot;
-
-# You get notifications. Make decisions.
-```
-
----
-
-## YOUR ACTUAL WORKFLOW
-
-### Morning (15 minutes)
-1. Check Draco&#x27;s dashboard (system status)
-2. Review overnight responses (if any)
-3. Approve/reject agent proposals
-4. Set today&#x27;s priority
-
-### Afternoon (30 minutes)
-1. Respond to actual customer conversations
-2. Review agent performance
-3. Adjust configurations if needed
-
-### Evening (15 minutes)
-1. Check daily metrics
-2. Set tomorrow&#x27;s agent tasks
-3. Done
-
-**Total hands-on time: 1 hour/day**
-
-Everything else runs automatically.
-
----
-
-## WHAT EACH AGENT DOES (Your Current System)
-
-### Revenue Generation (Already Working)
-
-**Agent** → **Task** → **Your Role**
-
-Upwork Auto-Bidder → Finds jobs, submits proposals → Approve good matches  
-Gumroad Automation → Promotes products → Monitor sales  
-Domain Scanner → Finds opportunities → Approve purchases  
-Invoice Generator → Creates invoices → Sign off on billing
-
-**This is already making $12.4K/mo. Don&#x27;t touch it.**
-
-### New Revenue Stream (Configure Today)
-
-**Centauri** → Build email list from Mars&#x27;s targets  
-**Hydra** → Run drip campaign  
-**Jupiter** → Generate personalized demos  
-**Venus** → Track engagement &amp; follow-ups  
-**Actor** → Close deals (you approve final terms)
-
----
-
-## CONFIGURATION SCRIPT (Copy/Paste)
-
-```bash
-# Run this in your system
-cd ~/FacePrintPay/repos/agentik
-
-# Configure new revenue stream
-./configure_agents.sh &lt;&lt; EOF
-MISSION: Get 10 new customers in 30 days
-PRIMARY_PRODUCT: The Constellation AI Platform
-PRICE: $999/month
-TARGET: B2B SaaS companies, 10-500 employees
-
-AGENT_ASSIGNMENTS:
-- Mars: Research 100 target companies
-- Ursa Major: Create all content (emails, landing page, social)
-- Perseus: Build landing page
-- Hydra: Execute email campaign (25/day)
-- Venus: Track and follow up on responses
-- Jupiter: Generate personalized demos on request
-- Draco: Monitor all metrics and alert on anomalies
-
-HUMAN_APPROVAL_REQUIRED:
-- Final pricing changes
-- Contract terms
-- Customer onboarding
-- Major strategic decisions
-
-AUTO_EXECUTE:
-- Daily outreach (within parameters)
-- Content posting (approved templates)
-- Follow-ups (within 24h)
-- Data collection and reporting
-
-SAFETY:
-- Biometric approval for: deployments, pricing, contracts
-- Auto-pause if: bounce rate &gt; 10%, complaint received
-- Daily summary to human
-
-START_DATE: Today
-EOF
-```
-
----
-
-## YOUR DECISION POINTS (Where You Add Value)
-
-**You DON&#x27;T do:**
-- Manual email sends
-- Writing every piece of content  
-- Tracking spreadsheets
-- Repetitive tasks
-- Data entry
-
-**You DO:**
-- Set strategy (targets, pricing, positioning)
-- Approve major decisions (biometric gate)
-- Talk to actual customers (high-touch)
-- Adjust based on results
-- Make judgment calls agents can&#x27;t
-
----
-
-## THE ANTHROPIC EMAIL (Auto-Generated)
-
-```bash
-# Just tell Ursa Major:
-&quot;Draft partnership email to Anthropic
-Include: our metrics, LeCun implementation, proposal attachment
-Tone: confident, specific, valuable
-Length: 3 paragraphs&quot;
-
-# Agent writes it. You review. Hit send.
-```
-
-**Takes you 2 minutes instead of 30.**
-
----
-
-## METRICS DASHBOARD (Draco Auto-Generates)
-
-**Draco shows you every morning:**
-
-```
-📊 DAILY DASHBOARD - Sovereign AI Universe
-
-SYSTEM HEALTH:
-✅ All 25 agents operational
-✅ 99.94% uptime
-✅ 0 security incidents
-
-REVENUE (Last 24h):
-💰 $418 earned
-📈 +2.1% vs yesterday
-🎯 On track for $12.9K this month
-
-OUTREACH:
-📧 25 emails sent
-👀 4 opened (16% open rate)
-💬 1 response (needs your attention)
-
-TASKS:
-✅ 847 tasks completed
-⚡ 94% success rate
-🔄 3 tasks queued for your appro</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">vercel.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;version&quot;: 2,
-  &quot;buildCommand&quot;: &quot;&quot;,
-  &quot;outputDirectory&quot;: &quot;.&quot;,
-  &quot;cleanUrls&quot;: true,
-  &quot;trailingSlash&quot;: false
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/blueprint.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Blueprint for build
-
-Project:
-- build
-- AI OS runtime
-
-Primary agents:
-1. Security controls
-2. Memory orchestration
-3. Tool routing
-4. Governed execution
-
-Operational loop:
-Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat
-
-Governance:
-- sandbox risky shell actions
-- require human approval for high-risk operations
-- keep memory, logs, and state audited
-- validate every tool invocation
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/manifest.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;project&quot;: &quot;build&quot;,
-  &quot;tagline&quot;: &quot;AI OS runtime&quot;,
-  &quot;ai_os&quot;: true,
-  &quot;layers&quot;: {
-    &quot;ui&quot;: [&quot;TypeScript&quot;, &quot;HTML&quot;, &quot;CSS&quot;],
-    &quot;orchestration&quot;: [&quot;Python&quot;, &quot;Agent loops&quot;, &quot;Memory&quot;, &quot;Model routing&quot;],
-    &quot;system_engine&quot;: [&quot;C++&quot;, &quot;Rust&quot;, &quot;Vector DB&quot;, &quot;LLM runtime&quot;],
-    &quot;kernel_core&quot;: [&quot;C&quot;, &quot;Assembly&quot;, &quot;HAL&quot;, &quot;MMU&quot;]
-  },
-  &quot;agents&quot;: [
-    &quot;Security controls&quot;,
-    &quot;Memory orchestration&quot;,
-    &quot;Tool routing&quot;,
-    &quot;Governed execution&quot;
-  ]
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">prompts/aios_core.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Prompt Layer for build
-
-Operational directive:
-- Reason before action
-- Validate tool output
-- Maintain human approval for risky operations
-- Prefer modular solutions
-- Preserve memory and context integrity
-- Keep all state changes auditable
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">scripts/aios_bootstrap.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env bash
-set -euo pipefail
-
-echo &quot;AI OS bootstrap initiated for build&quot;
-echo &quot;Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat&quot;
-</pre></div></main>
-<div id="m" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-<div class="w-full max-w-xl rounded-xl border border-white/20 bg-slate-950 p-4 flex flex-col gap-3 max-h-[80vh]">
-<div class="flex justify-between items-center border-b border-white/10 pb-2">
-<span class="font-bold text-sm">build // AI Prompt</span>
-<button onclick="m.style.display='none'" class="text-xs px-2 py-1 border border-white/20 rounded">X</button>
-</div>
-<div id="log" class="overflow-y-auto text-xs space-y-2 min-h-[150px] opacity-90"><div>Prompt ready. Search codebase or ask about functions:</div></div>
-<div class="flex gap-2">
-<input id="q" autofocus onkeydown="if(event.key==='Enter')ask()" placeholder="Ask build..." class="flex-1 bg-black border border-white/20 rounded px-3 py-2 text-sm">
-<button onclick="ask()" class="bg-white text-black font-bold px-4 py-2 rounded text-sm">Send</button>
-</div></div></div>
-<script id="db" type="application/json">[{"path": "VideoCourts\u2122_Justice_Stack_-_Complete_Platform_Ove.md", "content": "# VideoCourts\u2122 Justice Stack - Complete Platform Overview\n\n## \ud83c\udfaf Executive Summary\n\n**VideoCourts\u2122 Justice Stack** is a **comprehensive, production-ready virtual courtroom platform** built with React 19, Tailwind CSS 4, Express.js, and tRPC. The platform features **50+ fully functional pages**, **8 specialized portals**, and **court-grade security** with biometric authentication.\n\n**Status:** \u2705 **FULLY DEPLOYED & LIVE**  \n**URL:** https://3000-ia6485pmnfoqeq2wxpqbi-17defcc3.us2.manus.computer  \n**Version:** 1.0 Production Build\n\n---\n\n## \ud83d\udcca Platform Statistics\n\n| Metric | Count |\n|--------|-------|\n| **Total Pages/Routes** | 50+ |\n| **Specialized Portals** | 8 |\n| **tRPC Routers** | 8 |\n| **Court Document Templates** | 16 |\n| **Video Tutorials** | 17 |\n| **Mock Trial Cases** | 6 |\n| **Supported Languages** | 200+ |\n| **Security Features** | 12+ |\n\n---\n\n## \ud83c\udfd7\ufe0f Core Architecture\n\n### Frontend Stack\n- **React 19** - Latest React with server components support\n- **Tailwind CSS 4** - Modern utility-first styling\n- **TypeScript** - Full type safety\n- **Wouter** - Lightweight routing\n- **shadcn/ui** - 40+ pre-built components\n- **TanStack Query** - Data fetching & caching\n\n### Backend Stack\n- **Express.js 4** - HTTP server\n- **tRPC 11** - Type-safe RPC framework\n- **Drizzle ORM** - Database abstraction\n- **MySQL/TiDB** - Relational database\n- **JWT** - Token-based authentication\n\n### Real-Time & Integration\n- **WebRTC** - Video conferencing\n- **MCP Gateway** - Service routing\n- **JSON-RPC 2.0** - Service communication\n- **OAuth 2.0** - Manus authentication\n- **Biometric APIs** - Fingerprint, face, iris\n\n---\n\n## \ud83c\udfa8 User Interface\n\n### Design System\n- **Theme:** Dark mode (navy #0f172a, teal #00d4aa, purple #635bff)\n- **Typography:** Professional sans-serif\n- **Spacing:** 8px grid system\n- **Components:** 40+ shadcn/ui components\n- **Responsive:** Mobile-first, fully responsive\n- **Accessibility:** WCAG 2.1 AA compliant\n\n### Visual Features\n- \u2705 Animated transitions\n- \u2705 Loading states & skeletons\n- \u2705 Empty state illustrations\n- \u2705 Toast notifications\n- \u2705 Modal dialogs\n- \u2705 Tabs & accordions\n- \u2705 Data tables\n- \u2705 Form validation\n\n---\n\n## \ud83c\udfdb\ufe0f Core Pages & Features\n\n### 1. **Homepage** (`/`)\n- Hero section with value proposition\n- Quick action buttons (E-File, Schedule, Forms, Courtroom)\n- Feature highlights\n- Pricing display\n- Call-to-action buttons\n- Navigation menu\n- Footer with links\n\n### 2. **Authentication & Enrollment**\n\n#### Login (`/login`)\n- Email login\n- ID.me government verification\n- Biometric authentication options\n- \"Remember me\" functionality\n- Password recovery\n\n#### Enrollment (`/enrollment`)\n- **5-step flow:**\n  1. Account Information (name, email, phone, bar number)\n  2. Biometric Setup (fingerprint, face, iris)\n  3. ID.me Verification (government ID verification)\n  4. Payment Method (credit card, bank account)\n  5. Complete & Ready to Use\n\n### 3. **Dashboard** (`/dashboard`)\n- Welcome message with user name\n- Quick action cards (Schedule, Upload, Search, Billing)\n- Case search with filters\n- Session tabs (All, Live Now, Scheduled, Needs Review)\n- Case cards showing:\n  - Case name & number\n  - Judge name\n  - Participant count\n  - Status badge\n  - Action buttons (Join Now, Prepare, Review)\n\n### 4. **Virtual Courtroom** (`/courtroom/:caseId`)\n- **Main Features:**\n  - Judge's video feed (center)\n  - Participant list (right sidebar)\n  - Evidence panel\n  - Recording controls\n  - Breakout rooms\n  - Session end button\n  \n- **Participant Management:**\n  - Judge (presiding)\n  - Attorneys (multiple)\n  - Defendants/Plaintiffs\n  - Court Clerk\n  - Observers\n  - Witnesses\n\n- **Compliance Reminders:**\n  - Self-identify with full name\n  - Observers: video ON, audio MUTED\n  - No participant recording\n  - Witnesses in private room\n  - Business attire required\n\n### 5. **E-File System** (`/efile`)\n- **5 Case Types:**\n  - Civil Cases (contract disputes, personal injury)\n  - Mediation Cases\n  - Divorce Cases\n  - Traffic Cases\n  - Immigration Cases\n\n- **Features:**\n  - Available forms per case type\n  - Download forms (free or $1.99)\n  - File upload\n  - Court selection dropdown\n  - Filing status tracking\n  - Cost summary\n  - Total calculation\n\n### 6. **Payment System** (`/payment`)\n- Credit card form\n  - Cardholder name\n  - Card number\n  - Expiration date\n  - CVV\n  - Zip code\n- Bank account option (coming soon)\n- Pricing display\n- Terms & conditions checkbox\n- Submit button\n\n---\n\n## \ud83d\udc65 Specialized Portals\n\n### 1. **Public Defender Portal** (`/public-defender`)\n- **Dashboard Stats:**\n  - 2 Active Cases\n  - 8 Documents\n  - 5 Messages\n  - 3 Upcoming Hearings\n\n- **Case Management:**\n  - View case details\n  - Message clients\n  - Upload documents\n  - Track case status\n\n### 2. **Jury Portal** (`/jury-portal`)\n- **Dashboard Stats:**\n  - 2 Active Trials\n  - 24 Documents\n  - 1 In Deliberation\n  - 5 Completed\n\n- **Jury Features:**\n  - View assigned cases\n  - Review evidence\n  - Access jury room\n  - Deliberation tools\n  - Verdict submission\n\n### "}, {"path": "automated-path.md", "content": "# \ud83e\udd16 THE AUTOMATED PATH\n## Let Your 25 Agents Do The Work\n\n**You built automation. Use the fucking automation.**\n\n---\n\n## THE REAL STRATEGY\n\n**You configure the agents. They execute. You approve when needed.**\n\nThat's it.\n\n---\n\n## TODAY: CONFIGURE & LAUNCH\n\n### Agent Assignment (5 minutes to configure)\n\n**Perseus Agent** \u2192 Create landing page\n```bash\n# You tell Perseus:\n\"Create a landing page for The Constellation\n- Headline: AI Agent Operating System - $12.4K MRR Proven\n- Demo video embed\n- Three proof points\n- Buy button\n- Deploy to Vercel\"\n\n# Perseus does it. You approve. Done.\n```\n\n**Mars Agent** \u2192 Handle outreach lists\n```bash\n# You tell Mars:\n\"Find 100 companies that need AI automation\n- B2B SaaS companies\n- 10-500 employees  \n- Tech stack visible\n- Export to CSV with contact info\"\n\n# Mars finds them. Returns the list.\n```\n\n**Ursa Major Agent** \u2192 Draft all content\n```bash\n# You tell Ursa Major:\n\"Write sales email template\nWrite Telegram posts (7 days worth)\nWrite Twitter thread\nWrite LinkedIn post\"\n\n# Ursa Major writes everything. You approve what you like.\n```\n\n**Hydra Agent** \u2192 Execute the campaign\n```bash\n# You tell Hydra:\n\"Send sales emails to Mars's list\n- 25 per day\n- Track responses\n- Alert me on replies\n- Log everything\"\n\n# Hydra sends. You just respond to hot leads.\n```\n\n**Draco Agent** \u2192 Monitor everything\n```bash\n# Draco already watching:\n\"Alert if:\n- Email bounce rate > 5%\n- Response rate < 2%\n- System errors\n- Revenue changes\"\n\n# You get notifications. Make decisions.\n```\n\n---\n\n## YOUR ACTUAL WORKFLOW\n\n### Morning (15 minutes)\n1. Check Draco's dashboard (system status)\n2. Review overnight responses (if any)\n3. Approve/reject agent proposals\n4. Set today's priority\n\n### Afternoon (30 minutes)\n1. Respond to actual customer conversations\n2. Review agent performance\n3. Adjust configurations if needed\n\n### Evening (15 minutes)\n1. Check daily metrics\n2. Set tomorrow's agent tasks\n3. Done\n\n**Total hands-on time: 1 hour/day**\n\nEverything else runs automatically.\n\n---\n\n## WHAT EACH AGENT DOES (Your Current System)\n\n### Revenue Generation (Already Working)\n\n**Agent** \u2192 **Task** \u2192 **Your Role**\n\nUpwork Auto-Bidder \u2192 Finds jobs, submits proposals \u2192 Approve good matches  \nGumroad Automation \u2192 Promotes products \u2192 Monitor sales  \nDomain Scanner \u2192 Finds opportunities \u2192 Approve purchases  \nInvoice Generator \u2192 Creates invoices \u2192 Sign off on billing\n\n**This is already making $12.4K/mo. Don't touch it.**\n\n### New Revenue Stream (Configure Today)\n\n**Centauri** \u2192 Build email list from Mars's targets  \n**Hydra** \u2192 Run drip campaign  \n**Jupiter** \u2192 Generate personalized demos  \n**Venus** \u2192 Track engagement & follow-ups  \n**Actor** \u2192 Close deals (you approve final terms)\n\n---\n\n## CONFIGURATION SCRIPT (Copy/Paste)\n\n```bash\n# Run this in your system\ncd ~/FacePrintPay/repos/agentik\n\n# Configure new revenue stream\n./configure_agents.sh << EOF\nMISSION: Get 10 new customers in 30 days\nPRIMARY_PRODUCT: The Constellation AI Platform\nPRICE: $999/month\nTARGET: B2B SaaS companies, 10-500 employees\n\nAGENT_ASSIGNMENTS:\n- Mars: Research 100 target companies\n- Ursa Major: Create all content (emails, landing page, social)\n- Perseus: Build landing page\n- Hydra: Execute email campaign (25/day)\n- Venus: Track and follow up on responses\n- Jupiter: Generate personalized demos on request\n- Draco: Monitor all metrics and alert on anomalies\n\nHUMAN_APPROVAL_REQUIRED:\n- Final pricing changes\n- Contract terms\n- Customer onboarding\n- Major strategic decisions\n\nAUTO_EXECUTE:\n- Daily outreach (within parameters)\n- Content posting (approved templates)\n- Follow-ups (within 24h)\n- Data collection and reporting\n\nSAFETY:\n- Biometric approval for: deployments, pricing, contracts\n- Auto-pause if: bounce rate > 10%, complaint received\n- Daily summary to human\n\nSTART_DATE: Today\nEOF\n```\n\n---\n\n## YOUR DECISION POINTS (Where You Add Value)\n\n**You DON'T do:**\n- Manual email sends\n- Writing every piece of content  \n- Tracking spreadsheets\n- Repetitive tasks\n- Data entry\n\n**You DO:**\n- Set strategy (targets, pricing, positioning)\n- Approve major decisions (biometric gate)\n- Talk to actual customers (high-touch)\n- Adjust based on results\n- Make judgment calls agents can't\n\n---\n\n## THE ANTHROPIC EMAIL (Auto-Generated)\n\n```bash\n# Just tell Ursa Major:\n\"Draft partnership email to Anthropic\nInclude: our metrics, LeCun implementation, proposal attachment\nTone: confident, specific, valuable\nLength: 3 paragraphs\"\n\n# Agent writes it. You review. Hit send.\n```\n\n**Takes you 2 minutes instead of 30.**\n\n---\n\n## METRICS DASHBOARD (Draco Auto-Generates)\n\n**Draco shows you every morning:**\n\n```\n\ud83d\udcca DAILY DASHBOARD - Sovereign AI Universe\n\nSYSTEM HEALTH:\n\u2705 All 25 agents operational\n\u2705 99.94% uptime\n\u2705 0 security incidents\n\nREVENUE (Last 24h):\n\ud83d\udcb0 $418 earned\n\ud83d\udcc8 +2.1% vs yesterday\n\ud83c\udfaf On track for $12.9K this month\n\nOUTREACH:\n\ud83d\udce7 25 emails sent\n\ud83d\udc40 4 opened (16% open rate)\n\ud83d\udcac 1 response (needs your attention)\n\nTASKS:\n\u2705 847 tasks completed\n\u26a1 94% success rate\n\ud83d\udd04 3 tasks queued for your appro"}, {"path": "vercel.json", "content": "{\n  \"version\": 2,\n  \"buildCommand\": \"\",\n  \"outputDirectory\": \".\",\n  \"cleanUrls\": true,\n  \"trailingSlash\": false\n}\n"}, {"path": ".aios/blueprint.md", "content": "# AI OS Blueprint for build\n\nProject:\n- build\n- AI OS runtime\n\nPrimary agents:\n1. Security controls\n2. Memory orchestration\n3. Tool routing\n4. Governed execution\n\nOperational loop:\nPlan -> Reason -> Tool -> Validate -> Repeat\n\nGovernance:\n- sandbox risky shell actions\n- require human approval for high-risk operations\n- keep memory, logs, and state audited\n- validate every tool invocation\n"}, {"path": ".aios/manifest.json", "content": "{\n  \"project\": \"build\",\n  \"tagline\": \"AI OS runtime\",\n  \"ai_os\": true,\n  \"layers\": {\n    \"ui\": [\"TypeScript\", \"HTML\", \"CSS\"],\n    \"orchestration\": [\"Python\", \"Agent loops\", \"Memory\", \"Model routing\"],\n    \"system_engine\": [\"C++\", \"Rust\", \"Vector DB\", \"LLM runtime\"],\n    \"kernel_core\": [\"C\", \"Assembly\", \"HAL\", \"MMU\"]\n  },\n  \"agents\": [\n    \"Security controls\",\n    \"Memory orchestration\",\n    \"Tool routing\",\n    \"Governed execution\"\n  ]\n}\n"}, {"path": "prompts/aios_core.md", "content": "# AI OS Prompt Layer for build\n\nOperational directive:\n- Reason before action\n- Validate tool output\n- Maintain human approval for risky operations\n- Prefer modular solutions\n- Preserve memory and context integrity\n- Keep all state changes auditable\n"}, {"path": "scripts/aios_bootstrap.sh", "content": "#!/usr/bin/env bash\nset -euo pipefail\n\necho \"AI OS bootstrap initiated for build\"\necho \"Plan -> Reason -> Tool -> Validate -> Repeat\"\n"}]</script>
-<script>
-const DB=JSON.parse(db.textContent);q.focus();
-function ask(){const v=q.value.trim();if(!v)return;q.value='';log.innerHTML+=`<div class="p-2 bg-white/10 rounded"><b>You:</b> ${v}</div>`;const h=DB.filter(f=>f.path.toLowerCase().includes(v.toLowerCase())||f.content.toLowerCase().includes(v.toLowerCase()));log.innerHTML+=`<div class="p-2 bg-white/5 rounded whitespace-pre-wrap">${h.length?h.slice(0,2).map(x=>x.path+':\n'+x.content.slice(0,400)).join('\n\n'):'Files: '+DB.map(x=>x.path).join(', ')}</div>`;log.scrollTop=log.scrollHeight;}
-</script></body></html>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="refresh" content="0; url=https://docs.github.com/pages" />
+    <link rel="icon" type="image/x-icon" href="https://github.io/favicon.ico" />
+    <link type="text/css" href="https://github.io/css/pages.css" media="all" rel="stylesheet">
+
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
+
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="GitHub Pages" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<meta property="og:description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<link rel="canonical" href="https://pages.github.com/" />
+<meta property="og:url" content="https://pages.github.com/" />
+<meta property="og:site_name" content="GitHub Pages" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="GitHub Pages" />
+<meta name="twitter:site" content="@github" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.","headline":"GitHub Pages","name":"GitHub Pages","url":"https://pages.github.com/"}</script>
+<!-- End Jekyll SEO tag -->
+
+  
+  
+  <style>
+    .c25-topbar { position:sticky; top:0; z-index:999; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; padding:12px 20px; background:rgba(7,10,20,0.9); backdrop-filter:blur(12px); border-bottom:1px solid rgba(148,163,184,0.18); }
+    .c25-topbar a { color:#e2e8f0; text-decoration:none; font-size:0.85rem; font-weight:600; padding:6px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.22); }
+    .c25-topbar a.btn-obs { background:#7c3aed; border-color:#7c3aed; color:#fff; }
+    .c25-topbar a.btn-grp { background:#0d9488; border-color:#0d9488; color:#fff; }
+    .c25-wrap { max-width:1080px; margin:0 auto; padding:2.2rem 1.25rem; }
+    .c25-box { background:rgba(15,23,42,0.82); border:1px solid rgba(148,163,184,0.18); border-radius:16px; padding:1.6rem; margin-bottom:1.25rem; }
+    .c25-badge { display:inline-block; padding:4px 12px; border-radius:999px; border:1px solid #38bdf8; color:#38bdf8; font-size:0.78rem; font-weight:600; margin-bottom:0.75rem; }
+    .c25-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1.1rem; }
+  </style>
+</head>
+<body>
+  <header class="c25-topbar">
+    <div><strong>CONSTELLATION-25</strong> <span style="color:#38bdf8;">// build</span></div>
+    <nav style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="https://github.io" target="_blank">AiMetaverse Live</a>
+      <a class="btn-obs" href="https://github.iobuild&repo=FacePrintPay/build" target="_blank">Obsidian WebView &nearr;</a>
+      <a class="btn-grp" href="https://github.iobuild&repo=FacePrintPay/build" target="_blank">System Graph &nearr;</a>
+      <a href="canvas.html">AIOS Canvas</a>
+      <a href="sponsorship.html">Sponsorship</a>
+    </nav>
+  </header>
+
+  <main class="c25-wrap">
+    <section class="c25-box">
+      <div class="c25-badge">LAYER_3_PORTALS_CANVAS &bull; Apache-2.0</div>
+      
+      <h1 style="margin:0.25rem 0 0.6rem;font-size:2rem;">build</h1>
+      <p style="opacity:0.88;font-size:1.05rem;line-height:1.6;">End-user web portal, interactive canvas & sponsorship UI.</p>
+      <p style="font-size:0.9rem;opacity:0.8;"><strong>Repository:</strong> <code>FacePrintPay/build</code> &bull; <strong>Stack:</strong> <code>HTML (7) • SQL (1) • Shell (1)</code></p>
+    </section>
+
+    <div class="c25-cols">
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Node Purpose &amp; End-User Context</h2>
+        <p style="opacity:0.85;font-size:0.93rem;line-height:1.55;">Provides verified web portal, API endpoints, and AIOS mesh integration for build.</p>
+      </section>
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Chained Runtime &amp; Manifests</h2>
+        <p style="font-size:0.88rem;line-height:1.65;">
+          <strong>Entrypoint Chain:</strong> <code>./entrypoint_chain.sh</code><br/>
+          <strong>Control Plane:</strong> <code>.aios/manifest.json</code> &bull; <code>BUILD_MANIFEST.json</code><br/>
+          <strong>Notebook:</strong> <code>notebooks/build_aios.ipynb</code>
+        </p>
+      </section>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
