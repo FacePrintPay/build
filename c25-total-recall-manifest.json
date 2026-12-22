@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/build",
+  "stack": [
+    ".html(9)",
+    ".md(5)",
+    ".json(5)",
+    ".yml(3)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `FacePrintPay/build` \u2022 License: `Apache-2.0",
+  "file_count": 37,
+  "gh_pages_url": "https://faceprintpay.github.io/build/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/BUILD_MANIFEST.json",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085003/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085004/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085005/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085008/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085010/04_fixed_sovereign_monetization_build.md",
+    "recovered://ALL-FILES/termux_home/ApkBuilder/README.md",
+    "recovered://ALL-FILES/termux_home/build-apple/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/build-agentic-software-w-coral-os-agents/README.md"
+  ],
+  "synced_at": "2026-12-21T21:16:36.208233"
+}
